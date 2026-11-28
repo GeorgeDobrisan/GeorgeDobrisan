@@ -1,16 +1,16 @@
 # George
 
-Developer focused on service architecture and robust system implementation, currently working on Oracle B2C Service (CX RightNow).
+Developer focused on service architecture and robust system implementation. I build software and automations in whatever stack the problem needs.
 
 ## What I do
-- Implement and configure customer service solutions on Oracle B2C Service
 - Design system architecture and the integrations between systems
 - Build applications and automations, including AI-powered components
+- Implement and configure enterprise platforms (Oracle B2C Service among them)
 
 ## What I work with
-- **Platforms:** Oracle B2C Service (CX RightNow)
 - **Languages and stacks:** whatever the problem needs. I pick the right tool for the job rather than the other way around
 - **AI:** Claude and LLM agents, conversational systems, automation pipelines
+- **Platforms:** enterprise customer service platforms, cloud services, APIs
 
 ## Capabilities
 - Requirements analysis and system design
